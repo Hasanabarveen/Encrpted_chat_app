@@ -1,4 +1,4 @@
-# encrpted_chat
+# encrypted_chat
 AES Encrypted chat application using python
 
 📌 Project Overview – Encrypted Chat Application
